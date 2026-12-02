@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.95,
-          "height": 1.8,
-          "width": 1.8
+          "drill": 0.8,
+          "height": 2.0,
+          "width": 1.7
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -98,8 +98,76 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|143405000|96830000|e7f84fb6-8812-4216-81d5-8bd72ef99fc9|f2697344-2b2f-418c-8b45-ec0efb53e55e",
-          "pod svorkovnicou"
+          "silk_edge_clearance|112100000|70449800|2a5c2c63-7b5f-4fca-be3d-036ee624ad79|91614f30-ef9f-457e-8b2f-ef68c90b9f28",
+          ""
+        ],
+        [
+          "silk_edge_clearance|151400000|80690338|0262cf46-21b1-4104-92cd-4e150a156352|0e75c3b8-befc-431d-a514-15a2969bb015",
+          ""
+        ],
+        [
+          "silk_edge_clearance|151400000|83230338|0262cf46-21b1-4104-92cd-4e150a156352|642b3095-a792-4ffe-9770-3ad93a777662",
+          ""
+        ],
+        [
+          "silk_edge_clearance|151400000|84090338|0262cf46-21b1-4104-92cd-4e150a156352|e7e21ab4-bfa5-49cd-bbf0-d007e717b995",
+          ""
+        ],
+        [
+          "silk_edge_clearance|151400000|85770338|0262cf46-21b1-4104-92cd-4e150a156352|b962b04e-a886-4a7c-9ccd-66f4241b1fa7",
+          ""
+        ],
+        [
+          "silk_edge_clearance|151400000|86630338|0262cf46-21b1-4104-92cd-4e150a156352|f1c93d84-6184-4c10-b65b-0bd682ea7e3d",
+          ""
+        ],
+        [
+          "silk_edge_clearance|76200000|106897000|0262cf46-21b1-4104-92cd-4e150a156352|ce8c976a-57af-474a-ad2e-3472bc616c06",
+          ""
+        ],
+        [
+          "silk_edge_clearance|76200000|94677000|0262cf46-21b1-4104-92cd-4e150a156352|9b5800fd-c3b9-4a1c-8e03-b5546d01c10b",
+          ""
+        ],
+        [
+          "silk_over_copper|144527800|80050600|4a165cce-15ba-4e8e-9a4a-9ee0cc24bc3a|25bc786f-b5db-48d6-bbed-87c6165825f1",
+          ""
+        ],
+        [
+          "silk_over_copper|144527800|82390338|1694a1b6-717d-4cc1-9048-3c01fb5e991d|25bc786f-b5db-48d6-bbed-87c6165825f1",
+          ""
+        ],
+        [
+          "silk_over_copper|144527800|84930338|782c6f83-9d71-4651-b10c-b22faaef5d50|a8a96ec4-ac78-4b54-97f1-deb57df067e5",
+          ""
+        ],
+        [
+          "silk_over_copper|144527800|87350600|f086a9c1-62fb-4c84-8bd9-9eb997dab107|a8a96ec4-ac78-4b54-97f1-deb57df067e5",
+          ""
+        ],
+        [
+          "starved_thermal|105372300|106782000|c621a4ea-060b-4b67-aaa4-65d1a726346f|fa477804-7743-4680-bb04-edc9dbe036e8|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|107257400|79554500|c621a4ea-060b-4b67-aaa4-65d1a726346f|69054c11-ee2c-43a4-bc10-f462444eafb9|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|109728000|100659600|c621a4ea-060b-4b67-aaa4-65d1a726346f|81acf326-f832-4005-a0fb-55e2c58f3994|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|117339800|86330200|b097c488-a1f7-4bc5-b2ee-b3ade8e2336e|a7c853e3-8cf8-417a-85a4-db967b2030c6|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|124686505|81002133|b097c488-a1f7-4bc5-b2ee-b3ade8e2336e|2e01caca-3d1d-4f6c-bfb8-135f35d76330|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|129330200|86893100|b097c488-a1f7-4bc5-b2ee-b3ade8e2336e|4354bd7e-55b0-432b-b457-f34ea242673f|B.Cu",
+          ""
         ]
       ],
       "meta": {
@@ -203,10 +271,10 @@
         {
           "td_allow_use_two_tracks": false,
           "td_curve_segcount": 0,
-          "td_height_ratio": 1.0,
-          "td_length_ratio": 1.0,
-          "td_maxheight": 3.0,
-          "td_maxlen": 3.0,
+          "td_height_ratio": 0.8,
+          "td_length_ratio": 0.8,
+          "td_maxheight": 2.54,
+          "td_maxlen": 2.54,
           "td_on_pad_in_zone": false,
           "td_target_name": "td_round_shape",
           "td_width_to_size_filter_ratio": 0.9
@@ -215,9 +283,9 @@
           "td_allow_use_two_tracks": false,
           "td_curve_segcount": 0,
           "td_height_ratio": 1.0,
-          "td_length_ratio": 1.0,
-          "td_maxheight": 3.0,
-          "td_maxlen": 3.0,
+          "td_length_ratio": 0.8,
+          "td_maxheight": 2.54,
+          "td_maxlen": 2.54,
           "td_on_pad_in_zone": false,
           "td_target_name": "td_rect_shape",
           "td_width_to_size_filter_ratio": 0.9
@@ -225,10 +293,10 @@
         {
           "td_allow_use_two_tracks": false,
           "td_curve_segcount": 0,
-          "td_height_ratio": 1.0,
-          "td_length_ratio": 1.0,
-          "td_maxheight": 3.0,
-          "td_maxlen": 3.0,
+          "td_height_ratio": 0.8,
+          "td_length_ratio": 0.8,
+          "td_maxheight": 2.54,
+          "td_maxlen": 2.54,
           "td_on_pad_in_zone": false,
           "td_target_name": "td_track_end",
           "td_width_to_size_filter_ratio": 0.9
